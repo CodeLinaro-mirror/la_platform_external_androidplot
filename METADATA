@@ -5,11 +5,12 @@ third_party {
     type: HOMEPAGE
     value: "https://github.com/halfhp/androidplot"
   }
-  url {
-    type: ARCHIVE
-    value: "https://github.com/halfhp/androidplot/archive/0.6.0.zip"
+  identifier {
+    type: "Git"
+    value: "https://github.com/halfhp/androidplot.git"
+    version: "24dfe5d708dd409611fff1aa803ce3324a00db85"
+    closest_version: "0.6.0"
   }
-  version: "0.6.0"
   license_type: NOTICE
   last_upgrade_date {
     year: 2014
